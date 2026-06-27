@@ -20,6 +20,7 @@
 | `/AGENTS.md` | 本ファイル。テンプレート集保守用（AI 向け） |
 | `/template-project/` | 新規プロジェクトへコピーする完成形テンプレート |
 | `/examples/sample-project/` | テンプレート利用の完成イメージ |
+| `/instruction-templates/` | AI への指示文テンプレート（仕様変更・機能追加依頼用） |
 
 ---
 

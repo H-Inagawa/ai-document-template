@@ -84,7 +84,23 @@ flowchart LR
 
 ---
 
+## AI への指示方法
+
+仕様変更・機能追加を AI エージェントへ依頼する際は、
+[instruction-templates/](../../instruction-templates/) のテンプレートを利用してください。
+
+| テンプレート | 用途 |
+|-------------|------|
+| spec_change.md | 既存仕様の修正 |
+| new_feature.md | 新機能追加 |
+| design_decision.md | 設計判断の記録 |
+| doc_only.md | ドキュメントのみ更新 |
+| implementation.md | 確定仕様の実装 |
+
+---
+
 ## 参照
 
 - テンプレート本体: [template-project/](../../template-project/)
+- AI 指示テンプレート: [instruction-templates/](../../instruction-templates/)
 - テンプレート集の利用方法: [README.md（ルート）](../../README.md)

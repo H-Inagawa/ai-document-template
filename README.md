@@ -43,6 +43,7 @@
 3. `docs/project_overview.md` を編集し、プロジェクトの背景・目的・スコープを記載する
 4. `AGENTS.md` をプロジェクトのルールに合わせて調整する
 5. `docs/features/` に機能仕様書を追加する（`sample_feature.md` を複製して使用）
+6. （任意）`instruction-templates/` もコピーし、AI への指示文作成に利用する
 
 ```bash
 # コピー例（Linux / macOS）
@@ -76,6 +77,15 @@ Copy-Item -Recurse template-project\ C:\path\to\your-new-repo\
 │   └── developer/
 │       └── coding_guidelines.md
 │
+├── instruction-templates/       # AI への指示文テンプレート
+│   ├── README.md
+│   ├── generic.md
+│   ├── spec_change.md
+│   ├── new_feature.md
+│   ├── design_decision.md
+│   ├── doc_only.md
+│   └── implementation.md
+│
 └── examples/
     └── sample-project/
         └── README.md            # テンプレート利用の完成イメージ
@@ -96,6 +106,12 @@ Copy-Item -Recurse template-project\ C:\path\to\your-new-repo\
 | decision_log.md | docs/ | 設計判断履歴 |
 | coding_guidelines.md | developer/ | コーディング規約 |
 
+### AI 指示テンプレート
+
+| ファイル | 用途 |
+|---------|------|
+| [instruction-templates/](instruction-templates/) | AI への仕様変更・機能追加依頼用テンプレート集 |
+
 ---
 
 ## 推奨運用
@@ -105,5 +121,6 @@ Copy-Item -Recurse template-project\ C:\path\to\your-new-repo\
 - 機能単位で `docs/features/{機能名}.md` を作成する
 - 設計判断は `docs/decision_log.md` に残す
 - ドキュメントを正とし、実装との差異がある場合は実装を確認のうえ報告する
+- 仕様変更・機能追加の依頼は [instruction-templates/](instruction-templates/) のテンプレートを利用する
 
 詳細な完成イメージは [examples/sample-project/README.md](examples/sample-project/README.md) を参照してください。

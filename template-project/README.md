@@ -139,6 +139,9 @@ TODO: ソースコードディレクトリ（例: `src/`, `app/` など）が追
 | [docs/decision_log.md](docs/decision_log.md) | 設計判断履歴 |
 | [developer/coding_guidelines.md](developer/coding_guidelines.md) | コーディング規約 |
 
+TODO: テンプレート集リポジトリから `instruction-templates/` もコピーした場合は、
+`instruction-templates/README.md` を AI への指示文作成に利用する。
+
 ---
 
 ## 開発フロー
